@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Python Independence Course</title>
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1d2433;--muted:#5d6577;--line:#ddd9cf;--accent:#1f6f54;--warm:#f2b632;--code:#111827;--codeink:#e8eefc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:var(--accent);color:#fff;padding:22px 16px}
+header h1{margin:0;font-size:1.5rem}header p{margin:4px 0 0;opacity:.9}
+.wrap{display:flex;gap:24px;max-width:1100px;margin:0 auto;padding:20px 16px;align-items:flex-start}
+nav{width:260px;flex:none}
+nav h2{font-size:.9rem;margin:14px 0 4px;color:var(--muted)}
+nav button{display:block;width:100%;text-align:left;background:none;border:0;border-radius:8px;padding:6px 10px;font:inherit;font-size:.92rem;cursor:pointer;color:var(--ink)}
+nav button.on{background:var(--accent);color:#fff}
+main{flex:1;min-width:0}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+h2.title{margin:0 0 12px}
+h3{margin:0 0 6px;font-size:1.02rem;color:var(--accent)}
+p{margin:6px 0}
+code{background:#eceae3;border-radius:4px;padding:1px 5px}
+pre{background:var(--code);color:var(--codeink);border-radius:8px;padding:12px;overflow:auto;font:14px/1.5 ui-monospace,Consolas,monospace;white-space:pre-wrap}
+textarea{width:100%;font:14px/1.5 ui-monospace,Consolas,monospace;border:1px solid var(--line);border-radius:8px;padding:10px;resize:vertical}
+textarea.code{background:var(--code);color:var(--codeink)}
+.btn{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:8px 16px;font:inherit;cursor:pointer;margin:6px 6px 0 0}
+.btn.alt{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+.btn:disabled{opacity:.5;cursor:default}
+.note{font-size:.85rem;color:var(--muted)}
+.good{color:var(--accent);font-weight:600}.bad{color:#a5301f;font-weight:600}
+a{color:var(--accent)}
+@media(max-width:760px){.wrap{flex-direction:column}nav{width:100%;max-height:230px;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px}main{width:100%}}
+</style>
+</head>
+<body>
+<header><h1>Python Independence Course</h1><p>Learn to write, read and fix Python on your own. <span id="done"></span></p></header>
+<div class="wrap"><nav id="nav"></nav><main id="main"></main></div>
+<script src="course.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
